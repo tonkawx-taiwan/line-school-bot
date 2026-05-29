@@ -1,6 +1,7 @@
 name: LINE Bot Daily Send
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: '0 2 * * *'  # 09:00 ไทย
 
